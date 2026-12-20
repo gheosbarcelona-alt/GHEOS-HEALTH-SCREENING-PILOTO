@@ -1,4 +1,4 @@
-const CACHE = "gheos-health-screening-piloto-08-1";
+const CACHE = "gheos-health-screening-piloto-08-2";
 const ASSETS = ["./","./index.html","./style.css","./questions.js","./profile.js","./form.js","./manifest.webmanifest","./icon-192.png","./icon-512.png","./icon-180.png"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
