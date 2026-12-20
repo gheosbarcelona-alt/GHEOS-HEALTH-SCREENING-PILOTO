@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>GHEOS Health Screening · Formulario</title>
+<meta name="description" content="Cuestionario funcional PNIE, revisión 08">
+<meta name="theme-color" content="#3e593c"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta property="og:title" content="GHEOS Health Screening · PILOTO"><meta property="og:description" content="Cuestionario de salud integral en fase de prueba."><link rel="stylesheet" href="style.css"></head><body>
+<header><div class="head"><div class="brand">GHEOS <span> / SALUD INTEGRAL</span></div><div class="revision">PILOTO · Rev. 08</div></div></header>
+<main><div class="intro"><p class="eyebrow">Cuestionario funcional PNIE</p><h1>GHEOS Health Screening</h1><p>Cuestionario de salud integral. Tiempo estimado: 20–25 minutos.</p></div>
+<div class="progressbar"><div id="progress"></div></div><div class="progress-meta"><span id="step-label"></span><span id="count"></span></div>
+<div id="alert" role="alert" hidden></div>
+<form id="form" autocomplete="off" novalidate><div id="sections"></div>
+<nav class="actions"><button type="button" class="secondary" id="prev">Anterior</button><button type="button" id="next">Continuar</button></nav>
+</form>
+<section id="exit-screen" class="panel exit-screen" hidden>
+<h2 tabindex="-1" id="exit-title">Gracias por participar</h2>
+<p>Has salido del cuestionario. Las respuestas de esta sesión se han borrado.</p>
+<p>Ya puedes cerrar esta pestaña. Los informes que hayas guardado se mantienen en tu dispositivo.</p>
+<button type="button" class="secondary" id="restart">Iniciar nuevo cuestionario</button>
+</section>
+<footer><span>GHEOS Health Screening · Versión de prueba</span><button type="button" id="reset" class="link">Borrar respuestas</button></footer>
+</main><section id="print" aria-hidden="true"></section>
+<script src="questions.js"></script><script src="profile.js"></script><script src="form.js"></script><script>if ("serviceWorker" in navigator) window.addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));</script></body></html>
